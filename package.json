@@ -1,0 +1,22 @@
+{
+  "name": "code-poem-steg",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CodePoemSteg — 代码隐写术 × 代码诗歌",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "highlight.js": "^11.9.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "gh-pages": "^6.1.0",
+    "vite": "^5.1.0"
+  }
+}
